@@ -1,26 +1,33 @@
-# Finance Analytics with AI
+# Finance Analytics with Artificial Intelligence (AI)
 
 ## Project Overview
-This presentation explores how Artificial Intelligence is transforming the finance industry through automation, cybersecurity, financial analytics and intelligent decision-making.
 
-## Topics Covered
-- AI-powered cybersecurity – Darktrace
-- Financial chatbots – IBM Watson Assistant
-- Conversational banking – Google Dialogflow
-- Financial data analytics – Alteryx
-- Conversational banking – KAI by Kasisto
-- Market intelligence – AlphaSense
-- AI-driven loan approval – Upstart
-- Financial data platforms – Quandl
+This project explores how Artificial Intelligence is transforming the finance industry through automation, financial analytics, cybersecurity, fraud detection, and intelligent decision-making.
 
-## Key Learning Outcomes
-- Understand AI applications in financial services.
-- Explore AI-driven fraud detection and risk management.
-- Understand the role of conversational AI in banking.
-- Explore data-driven financial decision-making.
+## Key Areas Covered
+
+- AI-powered cybersecurity and fraud prevention
+- Financial data analytics and risk management
+- Conversational AI and intelligent banking chatbots
+- AI-based credit scoring and loan assessment
+- Financial market intelligence and predictive analytics
+- AI applications in investment research
+
+## AI Tools Explored
+
+Darktrace, IBM Watson Assistant, Google Dialogflow, Alteryx, KAI by Kasisto, AlphaSense, Upstart, Lenddo, SAS, Quandl, Bloomberg Terminal and Sentieo.
+
+## Project Objective
+
+To understand how AI-powered technologies help financial institutions improve operational efficiency, manage financial risks, enhance customer experiences, and make data-driven business decisions.
 
 ## Project Format
-PowerPoint Presentation (.pptx)
+
+PowerPoint Presentation (14 Slides)
+
+## Skills and Concepts
+
+Artificial Intelligence | Financial Analytics | FinTech | Risk Management | Fraud Detection | Predictive Analytics | Business Intelligence
 
 ## Author
 Sweetha Kumar
