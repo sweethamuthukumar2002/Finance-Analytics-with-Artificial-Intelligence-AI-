@@ -1,0 +1,2 @@
+# Finance-Analytics-with-Artificial-Intelligence-AI-
+Explore how Artificial Intelligence is transforming the finance industry through financial analytics, fraud detection, cybersecurity, credit risk assessment, predictive analytics, conversational banking, and market intelligence. Discover leading AI tools and their real-world applications in modern financial services and business decision-making.
